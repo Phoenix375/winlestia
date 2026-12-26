@@ -167,7 +167,7 @@ Window {
                             z: 2
                             cursorShape: Qt.PointingHandCursor
                             onClicked: {
-                                Bridge.navigate("workspace:apps");
+                                root.shellWindow.openMode("palette");
                                 root.dismiss();
                             }
                         }
