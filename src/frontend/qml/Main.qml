@@ -980,6 +980,10 @@ Window {
         active: false
         sourceComponent: NoticeOsd {}
     }
+    PhoenixIsland {
+        id: phoenixIsland
+        shellWindow: window
+    }
     Loader {
         id: livePillLoader
         objectName: "livePillLoader"
